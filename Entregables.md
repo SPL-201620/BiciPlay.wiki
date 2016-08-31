@@ -1,11 +1,7 @@
-## Diagrama de casos de uso
-![](https://github.com/SPL-201620/BiciPlay/blob/master/attachments/DCasosDeUso.png?raw=true)
+## [Diagrama de casos de uso](https://github.com/SPL-201620/BiciPlay/blob/master/attachments/DCasosDeUso.png?raw=true)
 
-## Diagrama de clases
-![](https://github.com/SPL-201620/BiciPlay/blob/master/attachments/DClases.png?raw=true)
+## [Diagrama de clases](https://github.com/SPL-201620/BiciPlay/blob/master/attachments/DClases.png?raw=true)
 
-## Diagrama de componentes
-![](https://github.com/SPL-201620/BiciPlay/blob/master/attachments/DComponentes.png?raw=true)
+## [Diagrama de componentes](https://github.com/SPL-201620/BiciPlay/blob/master/attachments/DComponentes.png?raw=true)
 
-## Diagrama de despliegue
-![](https://github.com/SPL-201620/BiciPlay/blob/master/attachments/DDespliegue.png?raw=true)
+## [Diagrama de despliegue](https://github.com/SPL-201620/BiciPlay/blob/master/attachments/DDespliegue.png?raw=true)
