@@ -1,4 +1,5 @@
 ## [Diagrama de casos de uso](https://github.com/SPL-201620/BiciPlay/blob/master/attachments/DCasosDeUso.png?raw=true)
+### [Matriz de subsistemas](https://github.com/SPL-201620/BiciPlay/raw/master/attachments/MatrizSubsistemas.pdf)
 
 
 ## [Diagrama de clases](https://github.com/SPL-201620/BiciPlay/blob/master/attachments/DClases.png?raw=true)
