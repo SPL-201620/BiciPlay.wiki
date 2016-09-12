@@ -7,6 +7,7 @@
 
 
 ## [Diagrama de componentes](https://github.com/SPL-201620/BiciPlay/blob/master/attachments/DComponentes.png?raw=true)
+### [Descripción componente adicional](https://docs.google.com/document/d/1nhPMXvX6l8W_kDQ_KSSmqhydahZzYnNYg7rwB7StaLw/edit?usp=sharing)
 ### [Interfaces java (están dentro del directorio de cada componente)](https://github.com/SPL-201620/BiciPlay/tree/master/app/controllers)
 
 
