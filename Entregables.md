@@ -12,3 +12,5 @@
 
 
 ## [Diagrama de despliegue](https://github.com/SPL-201620/BiciPlay/blob/master/attachments/DDespliegue.png?raw=true)
+
+## [Árbol de variabilidad](https://github.com/SPL-201620/BiciPlay/blob/master/attachments/ArbolVariabilidad.png?raw=true)
